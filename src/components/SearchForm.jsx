@@ -6,7 +6,7 @@ function SearchForm() {
   const [input, setInput] = useState("");
 
   // Add your API key here
-  const API_KEY = "94e9b3bf571793e7a54a5b21ea6d995d";
+  const API_KEY = "e47f817c9c9d758d68d578f520b604ea";
 
   const handleSearch = async (e) => {
     e.preventDefault();
